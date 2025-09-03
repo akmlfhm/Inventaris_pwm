@@ -13,7 +13,7 @@ class PermissionSeeder extends Seeder
     public function run(): void
     {
         // Tambah "gedung" di sini
-        $menuNames = collect(['barang', 'perolehan', 'ruangan', 'pengguna', 'gedung']);
+        $menuNames = collect(['barang', 'perolehan', 'ruangan', 'pengguna', 'gedung', 'kendaraan']);
         $permissionNames = ['tambah', 'lihat', 'detail', 'ubah', 'hapus'];
 
         $permissions = $menuNames->flatMap(function ($menuName) use ($permissionNames) {

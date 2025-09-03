@@ -187,6 +187,13 @@
         						<span>Data Gedung</span>
     						</a>
 						</li>
+						@endcan @can('lihat kendaraan')
+						<li class="nav-item dropdown{{ request()->routeIs('kendaraan.index') ? ' active' : '' }}">
+    						<a href="{{ route('kendaraan.index') }}" class="nav-link">
+        						<i class="fas fa-car"></i> 
+        						<span>Data Kendaraan</span>
+    						</a>
+						</li>												
 						@endcan
 						@can('lihat perolehan')
 						<li class="nav-item dropdown{{ request()->routeIs('perolehan.index') ? ' active' : '' }}">

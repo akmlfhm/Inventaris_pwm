@@ -20,7 +20,7 @@
 				<form action="{{ route('barang.store') }}" method="POST">
 					@csrf
 
-					<div class="row">
+					<!-- <div class="row">
 	<div class="col-lg-4">
 		<div class="form-group">
 			<label for="asset_type">Jenis Aset<span class="font-weight-bold text-danger">*</span></label>
@@ -39,7 +39,7 @@
 			@enderror
 		</div>
 	</div>
-</div>
+</div> -->
 
 					<div class="row">
 						<div class="col-lg-4">

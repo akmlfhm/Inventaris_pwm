@@ -178,7 +178,7 @@
 						@can('lihat barang')
 						<li class="nav-item dropdown{{ request()->routeIs('barang.index') ? ' active' : '' }}">
 							<a href="{{ route('barang.index') }}" class="nav-link"><i class="fas fa-boxes-stacked"></i> <span>Data
-									Aset</span></a>
+									Barang</span></a>
 						</li>
 						@endcan @can('lihat gedung')
 						<li class="nav-item dropdown{{ request()->routeIs('gedung.index') ? ' active' : '' }}">
@@ -194,7 +194,14 @@
         						<span>Data Kendaraan</span>
     						</a>
 						</li>												
-						@endcan
+						@endcan @can('lihat tanah')
+						<li class="nav-item dropdown{{ request()->routeIs('tanah.index') ? ' active' : '' }}">
+    						<a href="{{ route('tanah.index') }}" class="nav-link">
+        						<i class="fas fa-map"></i> 
+        						<span>Data Tanah</span>
+    						</a>
+						</li>												
+						@endcan 
 						@can('lihat perolehan')
 						<li class="nav-item dropdown{{ request()->routeIs('perolehan.index') ? ' active' : '' }}">
 							<a class="nav-link" href="{{ route('perolehan.index') }}"><i class="fas fa-face-laugh"></i>

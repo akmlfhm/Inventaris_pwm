@@ -4,6 +4,7 @@ use App\Http\Controllers\CommodityAcquisitionController;
 use App\Http\Controllers\CommodityController;
 use App\Http\Controllers\GedungController;
 use App\Http\Controllers\KendaraanController;
+use App\Http\Controllers\TanahController;
 use App\Http\Controllers\CommodityLocationController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\LoginController;
@@ -41,6 +42,7 @@ Route::middleware('auth')->group(function () {
     Route::resource('barang', CommodityController::class)->except('create', 'edit', 'show')->parameter('barang', 'commodity');
     Route::resource('gedung', GedungController::class);
     Route::resource('kendaraan', KendaraanController::class);
+    Route::resource('tanah', TanahController::class);
     Route::prefix('barang')->name('barang.')->group(function () {
         Route::post('/print', [CommodityController::class, 'generatePDF'])->name('print');
         Route::post('/print/{id}', [CommodityController::class, 'generatePDFIndividually'])->name('print-individual');
